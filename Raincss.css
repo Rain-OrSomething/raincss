@@ -1,0 +1,53 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+ font-family: "Merriweather", serif;
+font-family: "Rubik", sans-serif;
+font-family: "Roboto Mono", monospace;
+ 
+body {font-family: "Rubik", sans-serif;}
+ 
+.topbar {font-family: "Merriweather", serif;}
+ 
+.navbar {font-family: "Roboto Mono", monospace;}
+ 
+@media screen and (min-width: 601px) { 
+body {
+background: url(ben-lambert-KxdO8elL5_c-unsplash.jpg) center center fixed;
+background-size: 100%;
+color: #E5E3D2; } }
+
+@media screen and (max-width: 600px){
+body {
+background: url(ben-lambert-KxdO8elL5_c-unsplash.jpg)
+background-size: cover;
+color: #E5E3D2; } }
+ 
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #68623C;}
+::-webkit-scrollbar-thumb {
+background: #E5E3D2; } 
+ 
+h1 {
+color: #E5E3D2 !important;
+font-size: 100px;
+text-align: center !important;}
+
+h2 {
+color: #E5E3D2 !important;
+font-size: 24px;}
+
+h3 {
+color: #E5E3D2 !important;
+font-size: 18px;}
+   
+.container.main {
+background: #100F09);
+border: none;
+box-shadow: none;
+border-radius: 5px; }
+.col-md-9 {
+background: none; } 
